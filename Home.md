@@ -17,6 +17,6 @@ Gracias por probar -SSM-!
 -SSM- is a open source library made to handle scoreboards in a easy and simple way.
 Store, sort and select scores on a board up to 10 positions.
 
-This library is still in development, any questions and commentaries are welcome and I'll try to answer as quick as I can.
+This library is still in development, any questions and comments are welcome and I'll try to answer as quick as I can.
 
 Thanks for trying -SSM-!
